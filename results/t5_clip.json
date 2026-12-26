@@ -1,0 +1,575 @@
+{
+  "source": "clip.mp4",
+  "frames": 708,
+  "reco_runs": 70,
+  "state": "TRACK",
+  "words": [
+    "PLANET",
+    "COMET",
+    "GALAXY",
+    "NEBULA",
+    "METEOR",
+    "SATURN",
+    "ROCKET"
+  ],
+  "not_found": [
+    "ORBIT"
+  ],
+  "word_report": [
+    {
+      "word": "PLANET",
+      "status": "found",
+      "found": true,
+      "start": [
+        10,
+        3
+      ],
+      "direction": "up",
+      "cells": [
+        [
+          10,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "occurrences": [
+        {
+          "start": [
+            10,
+            3
+          ],
+          "direction": "up",
+          "cells": [
+            [
+              10,
+              3
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "score": 0.8719,
+          "substituted_cells": []
+        }
+      ]
+    },
+    {
+      "word": "ORBIT",
+      "status": "not found",
+      "found": false,
+      "start": null,
+      "direction": null,
+      "cells": [],
+      "occurrences": []
+    },
+    {
+      "word": "COMET",
+      "status": "found",
+      "found": true,
+      "start": [
+        11,
+        6
+      ],
+      "direction": "up-right",
+      "cells": [
+        [
+          11,
+          6
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "occurrences": [
+        {
+          "start": [
+            11,
+            6
+          ],
+          "direction": "up-right",
+          "cells": [
+            [
+              11,
+              6
+            ],
+            [
+              10,
+              7
+            ],
+            [
+              9,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "score": 0.902,
+          "substituted_cells": []
+        }
+      ]
+    },
+    {
+      "word": "GALAXY",
+      "status": "found",
+      "found": true,
+      "start": [
+        7,
+        7
+      ],
+      "direction": "up-left",
+      "cells": [
+        [
+          7,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "occurrences": [
+        {
+          "start": [
+            7,
+            7
+          ],
+          "direction": "up-left",
+          "cells": [
+            [
+              7,
+              7
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "score": 0.9845,
+          "substituted_cells": []
+        }
+      ]
+    },
+    {
+      "word": "NEBULA",
+      "status": "found with doubt",
+      "found": true,
+      "start": [
+        9,
+        10
+      ],
+      "direction": "up-left",
+      "cells": [
+        [
+          9,
+          10
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "occurrences": [
+        {
+          "start": [
+            9,
+            10
+          ],
+          "direction": "up-left",
+          "cells": [
+            [
+              9,
+              10
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "score": 0.6766,
+          "substituted_cells": [
+            [
+              7,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "word": "METEOR",
+      "status": "found with doubt",
+      "found": true,
+      "start": [
+        5,
+        11
+      ],
+      "direction": "down",
+      "cells": [
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "occurrences": [
+        {
+          "start": [
+            5,
+            11
+          ],
+          "direction": "down",
+          "cells": [
+            [
+              5,
+              11
+            ],
+            [
+              6,
+              11
+            ],
+            [
+              7,
+              11
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              9,
+              11
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "score": 0.5754,
+          "substituted_cells": [
+            [
+              10,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "word": "SATURN",
+      "status": "found with doubt",
+      "found": true,
+      "start": [
+        7,
+        5
+      ],
+      "direction": "up-left",
+      "cells": [
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "occurrences": [
+        {
+          "start": [
+            7,
+            5
+          ],
+          "direction": "up-left",
+          "cells": [
+            [
+              7,
+              5
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "score": 0.6929,
+          "substituted_cells": [
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "word": "ROCKET",
+      "status": "found with doubt",
+      "found": true,
+      "start": [
+        2,
+        4
+      ],
+      "direction": "right",
+      "cells": [
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "occurrences": [
+        {
+          "start": [
+            2,
+            4
+          ],
+          "direction": "right",
+          "cells": [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              2,
+              8
+            ],
+            [
+              2,
+              9
+            ]
+          ],
+          "score": 0.412,
+          "substituted_cells": [
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "drawn_words": [
+    "PLANET",
+    "COMET",
+    "GALAXY",
+    "NEBULA",
+    "METEOR",
+    "SATURN",
+    "ROCKET"
+  ],
+  "overlay_cells": 41,
+  "reprojection_error": 0.549,
+  "detection_ratio": 0.0353,
+  "search_runs": 13,
+  "corner_error_median_px": 5.49,
+  "swaps": 0,
+  "blur_skipped": 49,
+  "fps_median": 62.82,
+  "grid": "12x12",
+  "out_dir": "artifacts_t5"
+}

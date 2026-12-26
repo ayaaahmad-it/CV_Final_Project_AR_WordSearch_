@@ -1,0 +1,784 @@
+{
+  "criterion": "right grid size, >= 95% letters correct and all hidden words found",
+  "smallest_cell_px": 14.9,
+  "largest_tilt_deg": {
+    "x": 55,
+    "y": 50
+  },
+  "rotations_ok": 24,
+  "rotations_total": 24,
+  "cell_sizes": [
+    {
+      "page_height_frac": 0.95,
+      "cell_px": 40.6,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "page_height_frac": 0.8,
+      "cell_px": 34.1,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "page_height_frac": 0.65,
+      "cell_px": 27.7,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "page_height_frac": 0.55,
+      "cell_px": 23.5,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.98,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "page_height_frac": 0.45,
+      "cell_px": 19.2,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "page_height_frac": 0.4,
+      "cell_px": 17.1,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.98,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "page_height_frac": 0.35,
+      "cell_px": 14.9,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.95,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "page_height_frac": 0.3,
+      "cell_px": 12.8,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.62,
+      "words": 6,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "page_height_frac": 0.27,
+      "cell_px": 11.5,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.59,
+      "words": 3,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "page_height_frac": 0.24,
+      "cell_px": 10.2,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.4,
+      "words": 1,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "page_height_frac": 0.21,
+      "cell_px": 9.0,
+      "detected": false,
+      "size_ok": false,
+      "accuracy": 0.0,
+      "words": 0,
+      "reading_ok": false
+    },
+    {
+      "page_height_frac": 0.18,
+      "cell_px": 7.7,
+      "detected": false,
+      "size_ok": false,
+      "accuracy": 0.0,
+      "words": 0,
+      "reading_ok": false
+    }
+  ],
+  "tilts": [
+    {
+      "axis": "x",
+      "tilt_deg": 0,
+      "cell_px_min": 34.1,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 5,
+      "cell_px_min": 33.8,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 10,
+      "cell_px_min": 33.4,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 15,
+      "cell_px_min": 33.0,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 20,
+      "cell_px_min": 32.6,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 25,
+      "cell_px_min": 32.2,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 30,
+      "cell_px_min": 31.0,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 35,
+      "cell_px_min": 29.6,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 40,
+      "cell_px_min": 28.0,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 45,
+      "cell_px_min": 26.2,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.97,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 50,
+      "cell_px_min": 24.1,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.97,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 55,
+      "cell_px_min": 21.8,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.96,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 60,
+      "cell_px_min": 19.4,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.89,
+      "words": 7,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 65,
+      "cell_px_min": 16.8,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.79,
+      "words": 7,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 70,
+      "cell_px_min": 14.2,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.59,
+      "words": 2,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "axis": "x",
+      "tilt_deg": 75,
+      "cell_px_min": 11.6,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.27,
+      "words": 0,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 0,
+      "cell_px_min": 34.1,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 5,
+      "cell_px_min": 33.6,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 10,
+      "cell_px_min": 33.2,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 15,
+      "cell_px_min": 32.7,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 20,
+      "cell_px_min": 32.2,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 25,
+      "cell_px_min": 31.2,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 30,
+      "cell_px_min": 29.9,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 35,
+      "cell_px_min": 28.4,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 40,
+      "cell_px_min": 26.6,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 45,
+      "cell_px_min": 24.7,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 50,
+      "cell_px_min": 22.6,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.98,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 55,
+      "cell_px_min": 20.3,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.93,
+      "words": 7,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 60,
+      "cell_px_min": 17.9,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.86,
+      "words": 4,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 65,
+      "cell_px_min": 15.4,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.81,
+      "words": 2,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 70,
+      "cell_px_min": 12.8,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.51,
+      "words": 0,
+      "false_words": [],
+      "reading_ok": false
+    },
+    {
+      "axis": "y",
+      "tilt_deg": 75,
+      "cell_px_min": 10.2,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.06,
+      "words": 0,
+      "false_words": [],
+      "reading_ok": false
+    }
+  ],
+  "rotations": [
+    {
+      "roll_deg": 0,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 15,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 30,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 45,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 60,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 75,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.98,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 90,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 105,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 120,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 135,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.98,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 150,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 165,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 180,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 195,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 210,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 225,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 240,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 255,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 270,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 285,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 300,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.98,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 315,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 330,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 1.0,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    },
+    {
+      "roll_deg": 345,
+      "detected": true,
+      "size_ok": true,
+      "accuracy": 0.99,
+      "words": 8,
+      "false_words": [],
+      "reading_ok": true
+    }
+  ],
+  "real_photos": [
+    {
+      "photo": "example_1.png",
+      "detected": true,
+      "grid": "10x10",
+      "cell_px_min": 104.0,
+      "cell_px_mean": 104.0,
+      "side_ratio": 1.0,
+      "accuracy": 1.0,
+      "words": 8
+    },
+    {
+      "photo": "distance1.jpg",
+      "detected": true,
+      "grid": "10x10",
+      "cell_px_min": 46.3,
+      "cell_px_mean": 46.6,
+      "side_ratio": 0.99,
+      "accuracy": 1.0,
+      "words": 8
+    },
+    {
+      "photo": "image_14c161d7.jpg",
+      "detected": true,
+      "grid": "10x10",
+      "cell_px_min": 42.5,
+      "cell_px_mean": 43.4,
+      "side_ratio": 0.94,
+      "accuracy": 0.99,
+      "words": 8
+    },
+    {
+      "photo": "image_1e569403.jpg",
+      "detected": true,
+      "grid": "10x10",
+      "cell_px_min": 69.4,
+      "cell_px_mean": 71.5,
+      "side_ratio": 0.94,
+      "accuracy": 1.0,
+      "words": 8
+    },
+    {
+      "photo": "image_9e3ec1bf.jpg",
+      "detected": true,
+      "grid": "10x10",
+      "cell_px_min": 68.1,
+      "cell_px_mean": 68.2,
+      "side_ratio": 1.0,
+      "accuracy": 1.0,
+      "words": 8
+    },
+    {
+      "photo": "maeel.jpg",
+      "detected": true,
+      "grid": "10x10",
+      "cell_px_min": 55.6,
+      "cell_px_mean": 63.3,
+      "side_ratio": 0.74,
+      "accuracy": 0.96,
+      "words": 6
+    },
+    {
+      "photo": "on_table.jpg",
+      "detected": true,
+      "grid": "10x10",
+      "cell_px_min": 14.8,
+      "cell_px_mean": 19.9,
+      "side_ratio": 0.55,
+      "accuracy": 0.86,
+      "words": 6
+    },
+    {
+      "photo": "user_angle.jpg",
+      "detected": true,
+      "grid": "10x10",
+      "cell_px_min": 56.3,
+      "cell_px_mean": 105.0,
+      "side_ratio": 0.35,
+      "accuracy": 0.94,
+      "words": 7
+    }
+  ]
+}

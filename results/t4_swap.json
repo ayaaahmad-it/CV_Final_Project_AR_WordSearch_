@@ -1,0 +1,99 @@
+[
+  {
+    "mode": "in_place",
+    "words_before": [
+      "CAMERA",
+      "CORNER",
+      "EDGE",
+      "FILTER",
+      "KERNEL",
+      "MATRIX",
+      "PIXEL",
+      "VISION"
+    ],
+    "words_after": [
+      "CAMERA",
+      "EDGE",
+      "ROBOT"
+    ],
+    "expected_after": [
+      "CAMERA",
+      "EDGE",
+      "ROBOT"
+    ],
+    "new_page_correct": true,
+    "frames_until_words_shown": 7,
+    "frames_with_wrong_overlay": 0,
+    "swaps_detected_by_content_check": 1,
+    "word_searches": 2,
+    "readings_reused": 0
+  },
+  {
+    "mode": "removed",
+    "words_before": [
+      "CAMERA",
+      "CORNER",
+      "EDGE",
+      "FILTER",
+      "KERNEL",
+      "MATRIX",
+      "PIXEL",
+      "VISION"
+    ],
+    "words_after": [
+      "CAMERA",
+      "EDGE",
+      "ROBOT"
+    ],
+    "expected_after": [
+      "CAMERA",
+      "EDGE",
+      "ROBOT"
+    ],
+    "new_page_correct": true,
+    "frames_until_words_shown": 7,
+    "frames_with_wrong_overlay": 2,
+    "swaps_detected_by_content_check": 0,
+    "word_searches": 2,
+    "readings_reused": 0
+  },
+  {
+    "mode": "same_page_back",
+    "words_before": [
+      "CAMERA",
+      "CORNER",
+      "EDGE",
+      "FILTER",
+      "KERNEL",
+      "MATRIX",
+      "PIXEL",
+      "VISION"
+    ],
+    "words_after": [
+      "CAMERA",
+      "CORNER",
+      "EDGE",
+      "FILTER",
+      "KERNEL",
+      "MATRIX",
+      "PIXEL",
+      "VISION"
+    ],
+    "expected_after": [
+      "CAMERA",
+      "CORNER",
+      "EDGE",
+      "FILTER",
+      "KERNEL",
+      "MATRIX",
+      "PIXEL",
+      "VISION"
+    ],
+    "new_page_correct": true,
+    "frames_until_words_shown": 2,
+    "frames_with_wrong_overlay": 2,
+    "swaps_detected_by_content_check": 0,
+    "word_searches": 1,
+    "readings_reused": 0
+  }
+]

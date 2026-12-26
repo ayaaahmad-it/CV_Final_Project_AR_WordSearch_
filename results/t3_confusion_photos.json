@@ -1,0 +1,1450 @@
+{
+  "photos": 8,
+  "cells": 800,
+  "accuracy": 0.96875,
+  "top3_accuracy": 0.98625,
+  "matrix": [
+    [
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      55,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      43,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      80,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      30,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      24,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      39,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      40,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      24,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      47,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      14,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      96,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      77,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      23,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      23,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      23,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      16,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ?",
+  "top_confusions": [
+    {
+      "true": "D",
+      "pred": "O",
+      "count": 3
+    },
+    {
+      "true": "C",
+      "pred": "G",
+      "count": 2
+    },
+    {
+      "true": "G",
+      "pred": "O",
+      "count": 2
+    },
+    {
+      "true": "S",
+      "pred": "B",
+      "count": 2
+    },
+    {
+      "true": "W",
+      "pred": "V",
+      "count": 2
+    },
+    {
+      "true": "B",
+      "pred": "R",
+      "count": 1
+    },
+    {
+      "true": "C",
+      "pred": "I",
+      "count": 1
+    },
+    {
+      "true": "C",
+      "pred": "M",
+      "count": 1
+    },
+    {
+      "true": "C",
+      "pred": "O",
+      "count": 1
+    },
+    {
+      "true": "I",
+      "pred": "J",
+      "count": 1
+    }
+  ],
+  "confusable_pairs": [
+    {
+      "pair": "O/Q",
+      "errors": 1
+    },
+    {
+      "pair": "O/D",
+      "errors": 3
+    },
+    {
+      "pair": "C/G",
+      "errors": 2
+    },
+    {
+      "pair": "B/S",
+      "errors": 2
+    }
+  ],
+  "errors": [
+    {
+      "photo": "image_14c161d7.jpg",
+      "cell": [
+        0,
+        5
+      ],
+      "true": "Q",
+      "read": "O",
+      "confidence": 0.76,
+      "top3": [
+        [
+          "O",
+          0.76
+        ],
+        [
+          "Q",
+          0.883
+        ],
+        [
+          "D",
+          0.666
+        ]
+      ],
+      "cause": "confusable pair Q/O (same outline, small detail differs)"
+    },
+    {
+      "photo": "maeel.jpg",
+      "cell": [
+        7,
+        9
+      ],
+      "true": "W",
+      "read": "V",
+      "confidence": 0.746,
+      "top3": [
+        [
+          "V",
+          0.746
+        ],
+        [
+          "Y",
+          0.723
+        ],
+        [
+          "T",
+          0.518
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "maeel.jpg",
+      "cell": [
+        8,
+        7
+      ],
+      "true": "V",
+      "read": "?",
+      "confidence": 0.0,
+      "top3": [],
+      "cause": "no letter found in the cell (ink lost by the threshold or cut off)"
+    },
+    {
+      "photo": "maeel.jpg",
+      "cell": [
+        8,
+        9
+      ],
+      "true": "P",
+      "read": "?",
+      "confidence": 0.0,
+      "top3": [],
+      "cause": "no letter found in the cell (ink lost by the threshold or cut off)"
+    },
+    {
+      "photo": "maeel.jpg",
+      "cell": [
+        9,
+        9
+      ],
+      "true": "C",
+      "read": "I",
+      "confidence": 0.729,
+      "top3": [
+        [
+          "I",
+          0.729
+        ],
+        [
+          "T",
+          0.562
+        ],
+        [
+          "J",
+          0.541
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        0,
+        6
+      ],
+      "true": "G",
+      "read": "O",
+      "confidence": 0.662,
+      "top3": [
+        [
+          "O",
+          0.662
+        ],
+        [
+          "G",
+          0.665
+        ],
+        [
+          "J",
+          0.621
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        0,
+        7
+      ],
+      "true": "B",
+      "read": "R",
+      "confidence": 0.613,
+      "top3": [
+        [
+          "R",
+          0.613
+        ],
+        [
+          "H",
+          0.669
+        ],
+        [
+          "U",
+          0.649
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        0,
+        8
+      ],
+      "true": "C",
+      "read": "M",
+      "confidence": 0.409,
+      "top3": [
+        [
+          "M",
+          0.409
+        ],
+        [
+          "Y",
+          0.382
+        ],
+        [
+          "V",
+          0.373
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        0,
+        9
+      ],
+      "true": "N",
+      "read": "H",
+      "confidence": 0.662,
+      "top3": [
+        [
+          "H",
+          0.662
+        ],
+        [
+          "N",
+          0.62
+        ],
+        [
+          "K",
+          0.578
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        1,
+        1
+      ],
+      "true": "G",
+      "read": "O",
+      "confidence": 0.735,
+      "top3": [
+        [
+          "O",
+          0.735
+        ],
+        [
+          "G",
+          0.77
+        ],
+        [
+          "C",
+          0.623
+        ]
+      ],
+      "cause": "close template scores: the right letter is in the top-3"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        1,
+        4
+      ],
+      "true": "C",
+      "read": "G",
+      "confidence": 0.671,
+      "top3": [
+        [
+          "G",
+          0.671
+        ],
+        [
+          "C",
+          0.762
+        ],
+        [
+          "O",
+          0.703
+        ]
+      ],
+      "cause": "confusable pair C/G (same outline, small detail differs)"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        1,
+        9
+      ],
+      "true": "S",
+      "read": "B",
+      "confidence": 0.626,
+      "top3": [
+        [
+          "B",
+          0.626
+        ],
+        [
+          "S",
+          0.672
+        ],
+        [
+          "E",
+          0.59
+        ]
+      ],
+      "cause": "confusable pair S/B (same outline, small detail differs)"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        2,
+        0
+      ],
+      "true": "D",
+      "read": "O",
+      "confidence": 0.628,
+      "top3": [
+        [
+          "O",
+          0.628
+        ],
+        [
+          "D",
+          0.648
+        ],
+        [
+          "U",
+          0.666
+        ]
+      ],
+      "cause": "confusable pair D/O (same outline, small detail differs)"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        2,
+        2
+      ],
+      "true": "D",
+      "read": "O",
+      "confidence": 0.638,
+      "top3": [
+        [
+          "O",
+          0.638
+        ],
+        [
+          "D",
+          0.703
+        ],
+        [
+          "U",
+          0.624
+        ]
+      ],
+      "cause": "confusable pair D/O (same outline, small detail differs)"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        2,
+        4
+      ],
+      "true": "U",
+      "read": "H",
+      "confidence": 0.763,
+      "top3": [
+        [
+          "H",
+          0.763
+        ],
+        [
+          "U",
+          0.756
+        ],
+        [
+          "D",
+          0.632
+        ]
+      ],
+      "cause": "close template scores: the right letter is in the top-3"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        2,
+        9
+      ],
+      "true": "S",
+      "read": "B",
+      "confidence": 0.533,
+      "top3": [
+        [
+          "B",
+          0.533
+        ],
+        [
+          "S",
+          0.625
+        ],
+        [
+          "J",
+          0.585
+        ]
+      ],
+      "cause": "confusable pair S/B (same outline, small detail differs)"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        5,
+        3
+      ],
+      "true": "D",
+      "read": "O",
+      "confidence": 0.646,
+      "top3": [
+        [
+          "O",
+          0.646
+        ],
+        [
+          "D",
+          0.713
+        ],
+        [
+          "U",
+          0.672
+        ]
+      ],
+      "cause": "confusable pair D/O (same outline, small detail differs)"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        7,
+        2
+      ],
+      "true": "I",
+      "read": "J",
+      "confidence": 0.963,
+      "top3": [
+        [
+          "J",
+          0.963
+        ],
+        [
+          "I",
+          0.952
+        ],
+        [
+          "T",
+          0.827
+        ]
+      ],
+      "cause": "close template scores: the right letter is in the top-3"
+    },
+    {
+      "photo": "on_table.jpg",
+      "cell": [
+        9,
+        9
+      ],
+      "true": "C",
+      "read": "G",
+      "confidence": 0.744,
+      "top3": [
+        [
+          "G",
+          0.744
+        ],
+        [
+          "C",
+          0.869
+        ],
+        [
+          "O",
+          0.78
+        ]
+      ],
+      "cause": "confusable pair C/G (same outline, small detail differs)"
+    },
+    {
+      "photo": "user_angle.jpg",
+      "cell": [
+        6,
+        9
+      ],
+      "true": "S",
+      "read": "I",
+      "confidence": 0.633,
+      "top3": [
+        [
+          "I",
+          0.633
+        ],
+        [
+          "E",
+          0.633
+        ],
+        [
+          "S",
+          0.512
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "user_angle.jpg",
+      "cell": [
+        7,
+        9
+      ],
+      "true": "W",
+      "read": "V",
+      "confidence": 0.721,
+      "top3": [
+        [
+          "V",
+          0.721
+        ],
+        [
+          "Y",
+          0.706
+        ],
+        [
+          "S",
+          0.455
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "user_angle.jpg",
+      "cell": [
+        8,
+        6
+      ],
+      "true": "T",
+      "read": "?",
+      "confidence": 0.0,
+      "top3": [],
+      "cause": "no letter found in the cell (ink lost by the threshold or cut off)"
+    },
+    {
+      "photo": "user_angle.jpg",
+      "cell": [
+        8,
+        9
+      ],
+      "true": "P",
+      "read": "I",
+      "confidence": 0.963,
+      "top3": [
+        [
+          "I",
+          0.963
+        ],
+        [
+          "J",
+          0.93
+        ],
+        [
+          "T",
+          0.805
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "user_angle.jpg",
+      "cell": [
+        9,
+        8
+      ],
+      "true": "O",
+      "read": "R",
+      "confidence": 0.866,
+      "top3": [
+        [
+          "R",
+          0.866
+        ],
+        [
+          "K",
+          0.631
+        ],
+        [
+          "P",
+          0.629
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    },
+    {
+      "photo": "user_angle.jpg",
+      "cell": [
+        9,
+        9
+      ],
+      "true": "C",
+      "read": "O",
+      "confidence": 0.959,
+      "top3": [
+        [
+          "O",
+          0.959
+        ],
+        [
+          "Q",
+          0.791
+        ],
+        [
+          "G",
+          0.79
+        ]
+      ],
+      "cause": "edge cell: letter partly cut off by the grid border / page curve"
+    }
+  ]
+}

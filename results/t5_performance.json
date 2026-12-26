@@ -1,0 +1,28 @@
+{
+  "source": "data\\example_1.png",
+  "resolution": "1280x720",
+  "frames": 60,
+  "fps_median": 33.54,
+  "fps_mean": 19.3,
+  "ms_median": 29.81,
+  "ms_p95": 135.39,
+  "detection_ratio": 0.05,
+  "reco_runs": 3,
+  "blur_skipped": 0,
+  "states": {
+    "LOCK": 2,
+    "READ": 2,
+    "TRACK": 56
+  },
+  "words": [
+    "CAMERA",
+    "PIXEL",
+    "KERNEL",
+    "FILTER",
+    "CORNER",
+    "VISION",
+    "MATRIX",
+    "EDGE"
+  ],
+  "snapshots": 10
+}

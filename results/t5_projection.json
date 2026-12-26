@@ -1,0 +1,108 @@
+{
+  "accuracy": {
+    "still": {
+      "frames": 148,
+      "median_px": 0.9,
+      "p95_px": 0.9,
+      "max_px": 0.9,
+      "live_check_median_px": 0.05,
+      "live_checks": 2
+    },
+    "moving": {
+      "frames": 148,
+      "median_px": 0.89,
+      "p95_px": 1.1,
+      "max_px": 3.68,
+      "live_check_median_px": 2.84,
+      "live_checks": 2
+    },
+    "moving_with_hand_24pct": {
+      "frames": 120,
+      "median_px": 0.93,
+      "p95_px": 1.23,
+      "max_px": 2.15
+    },
+    "tilts": [
+      {
+        "tilt_deg": 0,
+        "frames": 38,
+        "median_px": 0.91,
+        "p95_px": 0.91,
+        "max_px": 0.91
+      },
+      {
+        "tilt_deg": 10,
+        "frames": 38,
+        "median_px": 0.96,
+        "p95_px": 0.96,
+        "max_px": 0.96
+      },
+      {
+        "tilt_deg": 20,
+        "frames": 38,
+        "median_px": 0.84,
+        "p95_px": 0.85,
+        "max_px": 0.85
+      },
+      {
+        "tilt_deg": 30,
+        "frames": 38,
+        "median_px": 1.06,
+        "p95_px": 1.06,
+        "max_px": 1.07
+      },
+      {
+        "tilt_deg": 40,
+        "frames": 38,
+        "median_px": 3.28,
+        "p95_px": 3.29,
+        "max_px": 3.29
+      },
+      {
+        "tilt_deg": 50,
+        "frames": 38,
+        "median_px": 3.24,
+        "p95_px": 3.24,
+        "max_px": 3.24
+      }
+    ]
+  },
+  "occlusion": [
+    {
+      "hand_depth": 0.2,
+      "occlusion_mask": false,
+      "line_pixels_on_hand_pct": 4.42,
+      "visible_line_kept_pct": null
+    },
+    {
+      "hand_depth": 0.2,
+      "occlusion_mask": true,
+      "line_pixels_on_hand_pct": 0.04,
+      "visible_line_kept_pct": 97.6
+    },
+    {
+      "hand_depth": 0.45,
+      "occlusion_mask": false,
+      "line_pixels_on_hand_pct": 23.12,
+      "visible_line_kept_pct": null
+    },
+    {
+      "hand_depth": 0.45,
+      "occlusion_mask": true,
+      "line_pixels_on_hand_pct": 0.22,
+      "visible_line_kept_pct": 94.9
+    },
+    {
+      "scene": "moving shadow, no hand",
+      "covered_share_mean_pct": 0.0,
+      "covered_share_max_pct": 0.0,
+      "words_drawn_min": 8
+    }
+  ],
+  "canvas": {
+    "frames": 150,
+    "frames_with_lines": 146,
+    "canvas_rebuilds": 1,
+    "word_searches": 1
+  }
+}

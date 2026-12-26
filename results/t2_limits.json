@@ -1,0 +1,114 @@
+{
+  "source": "data/example_1.png",
+  "smallest_detected_cell_px": 28.5,
+  "largest_detected_skew_deg": 30,
+  "cell_sizes": [
+    {
+      "scale": 1.0,
+      "width": 1240,
+      "detected": true,
+      "rows": 10,
+      "cols": 10,
+      "cell_px": 106.2
+    },
+    {
+      "scale": 0.8,
+      "width": 992,
+      "detected": true,
+      "rows": 10,
+      "cols": 10,
+      "cell_px": 85.0
+    },
+    {
+      "scale": 0.65,
+      "width": 806,
+      "detected": true,
+      "rows": 10,
+      "cols": 10,
+      "cell_px": 69.0
+    },
+    {
+      "scale": 0.5,
+      "width": 620,
+      "detected": true,
+      "rows": 10,
+      "cols": 10,
+      "cell_px": 53.1
+    },
+    {
+      "scale": 0.4,
+      "width": 496,
+      "detected": true,
+      "rows": 10,
+      "cols": 10,
+      "cell_px": 42.4
+    },
+    {
+      "scale": 0.33,
+      "width": 409,
+      "detected": true,
+      "rows": 12,
+      "cols": 12,
+      "cell_px": 32.2
+    },
+    {
+      "scale": 0.27,
+      "width": 335,
+      "detected": true,
+      "rows": 10,
+      "cols": 10,
+      "cell_px": 28.5
+    }
+  ],
+  "skews": [
+    {
+      "skew_deg": 0,
+      "detected": true,
+      "rows": 10,
+      "cols": 10,
+      "cell_px": 106.2
+    },
+    {
+      "skew_deg": 10,
+      "detected": true,
+      "rows": 10,
+      "cols": 10,
+      "cell_px": 95.8
+    },
+    {
+      "skew_deg": 20,
+      "detected": true,
+      "rows": 10,
+      "cols": 10,
+      "cell_px": 80.0
+    },
+    {
+      "skew_deg": 30,
+      "detected": true,
+      "rows": 8,
+      "cols": 10,
+      "cell_px": 42.4
+    },
+    {
+      "skew_deg": 40,
+      "detected": false,
+      "rows": 0,
+      "cols": 0,
+      "cell_px": 0.0
+    },
+    {
+      "skew_deg": 50,
+      "detected": false,
+      "rows": 0,
+      "cols": 0,
+      "cell_px": 0.0
+    },
+    {
+      "skew_deg": 60,
+      "detected": false,
+      "rows": 0,
+      "cols": 0,
+      "cell_px": 0.0
+    }
+  ]
+}

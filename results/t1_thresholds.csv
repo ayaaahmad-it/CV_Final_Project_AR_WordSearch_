@@ -1,0 +1,9 @@
+lighting,threshold,reading_accuracy,correct,total,ink_iou_vs_clean,time_ms
+uniform,otsu,1.0,100,100,0.9793,2.14
+uniform,adaptive,1.0,100,100,1.0,12.05
+gradient,otsu,0.52,52,100,0.1751,1.42
+gradient,adaptive,1.0,100,100,0.991,11.03
+vignette,otsu,0.98,98,100,0.2823,1.53
+vignette,adaptive,1.0,100,100,0.9965,11.47
+hard_shadow,otsu,0.61,61,100,0.2178,2.06
+hard_shadow,adaptive,0.88,88,100,0.9564,11.72

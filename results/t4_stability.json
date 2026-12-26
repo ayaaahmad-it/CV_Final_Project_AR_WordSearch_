@@ -1,0 +1,45 @@
+{
+  "still": {
+    "frames": 150,
+    "detection_ratio": 0.033,
+    "reads": 3,
+    "word_searches": 1
+  },
+  "moving_with_blur": {
+    "frames": 150,
+    "detection_ratio": 0.067,
+    "blurred_frames": 24,
+    "blur_frames_skipped": 24,
+    "reads_on_blurred_frames": 0,
+    "tracked_share": 0.847,
+    "reads": 3,
+    "word_searches": 1,
+    "refresh_detections": 6,
+    "reanchors": 0,
+    "words": [
+      "CAMERA",
+      "CORNER",
+      "EDGE",
+      "FILTER",
+      "KERNEL",
+      "MATRIX",
+      "PIXEL",
+      "VISION"
+    ]
+  },
+  "shadow_and_uneven_light": {
+    "frames": 150,
+    "tracked_share": 0.973,
+    "detection_ratio": 0.033,
+    "words": [
+      "CAMERA",
+      "CORNER",
+      "EDGE",
+      "FILTER",
+      "KERNEL",
+      "MATRIX",
+      "PIXEL",
+      "VISION"
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "rows": [
+    {
+      "case": "clean",
+      "filter": "none",
+      "psnr_db": 99.0,
+      "time_ms": 0.0,
+      "reading_accuracy": 1.0,
+      "correct": 100,
+      "total": 100
+    },
+    {
+      "case": "clean",
+      "filter": "gaussian",
+      "psnr_db": 26.44,
+      "time_ms": 0.74,
+      "reading_accuracy": 1.0,
+      "correct": 100,
+      "total": 100
+    },
+    {
+      "case": "clean",
+      "filter": "median",
+      "psnr_db": 29.82,
+      "time_ms": 4.96,
+      "reading_accuracy": 1.0,
+      "correct": 100,
+      "total": 100
+    },
+    {
+      "case": "clean",
+      "filter": "bilateral",
+      "psnr_db": 39.03,
+      "time_ms": 5.31,
+      "reading_accuracy": 1.0,
+      "correct": 100,
+      "total": 100
+    },
+    {
+      "case": "gaussian_noise",
+      "filter": "none",
+      "psnr_db": 22.88,
+      "time_ms": 0.0,
+      "reading_accuracy": 0.03,
+      "correct": 3,
+      "total": 100
+    },
+    {
+      "case": "gaussian_noise",
+      "filter": "gaussian",
+      "psnr_db": 24.02,
+      "time_ms": 0.68,
+      "reading_accuracy": 0.22,
+      "correct": 22,
+      "total": 100
+    },
+    {
+      "case": "gaussian_noise",
+      "filter": "median",
+      "psnr_db": 27.98,
+      "time_ms": 4.61,
+      "reading_accuracy": 0.23,
+      "correct": 23,
+      "total": 100
+    },
+    {
+      "case": "gaussian_noise",
+      "filter": "bilateral",
+      "psnr_db": 28.49,
+      "time_ms": 5.07,
+      "reading_accuracy": 0.89,
+      "correct": 89,
+      "total": 100
+    },
+    {
+      "case": "salt_pepper",
+      "filter": "none",
+      "psnr_db": 16.18,
+      "time_ms": 0.0,
+      "reading_accuracy": 0.04,
+      "correct": 4,
+      "total": 100
+    },
+    {
+      "case": "salt_pepper",
+      "filter": "gaussian",
+      "psnr_db": 22.96,
+      "time_ms": 0.59,
+      "reading_accuracy": 0.05,
+      "correct": 5,
+      "total": 100
+    },
+    {
+      "case": "salt_pepper",
+      "filter": "median",
+      "psnr_db": 29.44,
+      "time_ms": 4.88,
+      "reading_accuracy": 1.0,
+      "correct": 100,
+      "total": 100
+    },
+    {
+      "case": "salt_pepper",
+      "filter": "bilateral",
+      "psnr_db": 16.95,
+      "time_ms": 5.21,
+      "reading_accuracy": 0.04,
+      "correct": 4,
+      "total": 100
+    },
+    {
+      "case": "motion_blur",
+      "filter": "none",
+      "psnr_db": 18.49,
+      "time_ms": 0.0,
+      "reading_accuracy": 0.9,
+      "correct": 90,
+      "total": 100
+    },
+    {
+      "case": "motion_blur",
+      "filter": "gaussian",
+      "psnr_db": 18.38,
+      "time_ms": 0.68,
+      "reading_accuracy": 0.9,
+      "correct": 90,
+      "total": 100
+    },
+    {
+      "case": "motion_blur",
+      "filter": "median",
+      "psnr_db": 18.42,
+      "time_ms": 4.82,
+      "reading_accuracy": 0.91,
+      "correct": 91,
+      "total": 100
+    },
+    {
+      "case": "motion_blur",
+      "filter": "bilateral",
+      "psnr_db": 18.27,
+      "time_ms": 5.36,
+      "reading_accuracy": 0.89,
+      "correct": 89,
+      "total": 100
+    },
+    {
+      "case": "noise+blur",
+      "filter": "none",
+      "psnr_db": 19.98,
+      "time_ms": 0.0,
+      "reading_accuracy": 0.33,
+      "correct": 33,
+      "total": 100
+    },
+    {
+      "case": "noise+blur",
+      "filter": "gaussian",
+      "psnr_db": 19.57,
+      "time_ms": 0.77,
+      "reading_accuracy": 0.88,
+      "correct": 88,
+      "total": 100
+    },
+    {
+      "case": "noise+blur",
+      "filter": "median",
+      "psnr_db": 19.99,
+      "time_ms": 4.96,
+      "reading_accuracy": 0.95,
+      "correct": 95,
+      "total": 100
+    },
+    {
+      "case": "noise+blur",
+      "filter": "bilateral",
+      "psnr_db": 19.82,
+      "time_ms": 5.09,
+      "reading_accuracy": 0.98,
+      "correct": 98,
+      "total": 100
+    }
+  ]
+}

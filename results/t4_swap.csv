@@ -1,0 +1,4 @@
+mode,words_before,words_after,expected_after,new_page_correct,frames_until_words_shown,frames_with_wrong_overlay,swaps_detected_by_content_check,word_searches,readings_reused
+in_place,"[""CAMERA"", ""CORNER"", ""EDGE"", ""FILTER"", ""KERNEL"", ""MATRIX"", ""PIXEL"", ""VISION""]","[""CAMERA"", ""EDGE"", ""ROBOT""]","[""CAMERA"", ""EDGE"", ""ROBOT""]",True,7,0,1,2,0
+removed,"[""CAMERA"", ""CORNER"", ""EDGE"", ""FILTER"", ""KERNEL"", ""MATRIX"", ""PIXEL"", ""VISION""]","[""CAMERA"", ""EDGE"", ""ROBOT""]","[""CAMERA"", ""EDGE"", ""ROBOT""]",True,7,2,0,2,0
+same_page_back,"[""CAMERA"", ""CORNER"", ""EDGE"", ""FILTER"", ""KERNEL"", ""MATRIX"", ""PIXEL"", ""VISION""]","[""CAMERA"", ""CORNER"", ""EDGE"", ""FILTER"", ""KERNEL"", ""MATRIX"", ""PIXEL"", ""VISION""]","[""CAMERA"", ""CORNER"", ""EDGE"", ""FILTER"", ""KERNEL"", ""MATRIX"", ""PIXEL"", ""VISION""]",True,2,2,0,1,0
